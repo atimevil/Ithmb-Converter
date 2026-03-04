@@ -1,0 +1,22 @@
+# 변환된 사진 출력
+Converted/
+
+# AI 모델 파일 (용량 큼)
+models/
+
+# iPod 데이터 (개인 정보)
+Photo Database
+Thumbs/
+
+# 테스트 이미지
+test_*.jpg
+test_*.png
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
